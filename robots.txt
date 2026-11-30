@@ -1,0 +1,7 @@
+# NOTE: crawlers only read robots.txt at the ROOT of a domain
+# (https://example.com/robots.txt). Inside a sub-folder it has NO effect.
+# The reliable protections are already in the project: the noindex meta tags
+# in each index.html and the X-Robots-Tag header set by .htaccess (Apache).
+# Optional: copy these two lines to your domain's root robots.txt.
+User-agent: *
+Disallow: /mothers-day-garden/
