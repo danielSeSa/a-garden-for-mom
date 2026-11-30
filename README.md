@@ -51,11 +51,6 @@ Each page has `noindex` meta tags, and `.htaccess` sends an `X-Robots-Tag` heade
 - Sharing the photo and some features require **HTTPS**.
 - Fonts (Vazirmatn / Nunito) load from Google Fonts. For full privacy, self-host them.
 
-### Credits and licensing
-- Code: [MIT](LICENSE) (replace `[Your Name]` in the license file).
-- `assets/music.mp3` is an original, synthesized loop released under CC0. If you add your own song, make sure you have the right to publish it.
-- Fonts are under the SIL Open Font License (loaded from Google Fonts, not bundled).
-
 ---
 
 <a id="فارسی"></a>
@@ -104,10 +99,5 @@ Each page has `noindex` meta tags, and `.htaccess` sends an `X-Robots-Tag` heade
 - **iOS (سافاری ۱۵ به بالا): انتظار می‌رود کار کند ولی تست نشده.** نکته‌ها: ارسال عکس با Web Share پشتیبانی می‌شود؛ **کلید بی‌صدای آیفون** همه‌ی صداها (افکت و موزیک) را قطع می‌کند؛ روی iOS لرزش وجود ندارد؛ سافاری ممکن است بعد از حدود ۷ روز بدون بازدید اطلاعات ذخیره‌شده را پاک کند، مگر اینکه سایت به صفحه‌ی اصلی اضافه شده باشد؛ دکمه‌ی «ذخیره‌ی عکس» ممکن است عکس را باز کند، پس انگشت را روی عکس نگه دار.
 - ارسال عکس و بعضی قابلیت‌ها به **HTTPS** نیاز دارند.
 - فونت‌ها (وزیرمتن / Nunito) از Google Fonts لود می‌شوند. برای حریم خصوصی کامل، خودت هاستشان کن.
-
-### منابع و مجوز
-- کد: [MIT](LICENSE) (عبارت `[Your Name]` را در فایل لایسنس عوض کن).
-- فایل `assets/music.mp3` یک لوپ اورجینال و ساخته‌شده با کد است و با CC0 منتشر شده. اگر آهنگ خودت را گذاشتی، مطمئن شو حق انتشار آن را داری.
-- فونت‌ها تحت SIL Open Font License هستند (از Google Fonts لود می‌شوند و داخل پروژه نیستند).
 
 </div>
